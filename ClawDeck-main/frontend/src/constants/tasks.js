@@ -1,0 +1,16 @@
+export const TASKS = [
+  { id: 'test-ai',      label: 'Test AI',         icon: '🧠', color: '#f368e0', type: 'ai'    },
+  { id: 'git-commit',   label: 'Git Commit',      icon: '📝', color: '#6c5ce7', type: 'ai'    },
+  { id: 'fix-build',    label: 'Fix Build',       icon: '🔧', color: '#a29bfe', type: 'ai'    },
+  { id: 'run-dev',      label: 'Run Dev',         icon: '▶',  color: '#00d68f', type: 'shell' },
+  { id: 'stop-dev',     label: 'Stop Dev',        icon: '⏹',  color: '#ff4757', type: 'shell' },
+  { id: 'kill-port',    label: 'Kill Port',       icon: '🔌', color: '#ffa502', type: 'shell' },
+  { id: 'git-pull',     label: 'Git Pull',        icon: '⬇',  color: '#1e90ff', type: 'shell' },
+  { id: 'git-push',     label: 'Git Push',        icon: '⬆',  color: '#00b894', type: 'shell' },
+  { id: 'install-deps', label: 'Install Deps',    icon: '📦', color: '#e17055', type: 'shell' },
+  { id: 'run-tests',    label: 'Run Tests',       icon: '🧪', color: '#fdcb6e', type: 'shell' },
+  { id: 'open-logs',    label: 'Open Logs',       icon: '📋', color: '#74b9ff', type: 'shell' },
+  { id: 'open-youtube', label: 'YouTube',         icon: '▶️', color: '#ff0000', type: 'link'  },
+  { id: 'open-twitter', label: 'Twitter',         icon: '🐦', color: '#1da1f2', type: 'link'  },
+  { id: 'open-chatgpt', label: 'ChatGPT',         icon: '🤖', color: '#10a37f', type: 'link'  },
+]
